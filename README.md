@@ -99,11 +99,10 @@ cut
 
 Clone the repository:
 
-git clone https://github.com/kamel1knight/linux-admin-dashboard.git
+git clone https://github.com/kamel1knight/terminal_linux_admin_dashboard.git
 
 Enter the project directory:
-
-cd linux-admin-dashboard
+cd terminal_linux_admin_dashboard
 
 Make the script executable:
 
